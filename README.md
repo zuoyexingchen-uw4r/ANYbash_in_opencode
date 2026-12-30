@@ -1,5 +1,7 @@
 # anybash（opencode-shell-select）
 
+![](./docs/1.jpg)
+
 一个 OpenCode V2 插件：指定 **shell 工具**（模型执行命令用的那个工具）实际调用哪个 shell。
 模型自己也可以选用合适的bash。它会向模型报告整机搜索到的所有bash。
 > 实现：日常命令用niu bash，C++打包则换成msys2
