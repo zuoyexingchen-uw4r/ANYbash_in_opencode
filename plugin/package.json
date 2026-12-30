@@ -1,0 +1,28 @@
+{
+  "name": "opencode-shell-select",
+  "version": "1.2.0",
+  "description": "OpenCode plugin: choose which shell the shell tool invokes (globally, per command pattern, or per call chosen by the AI via #@shell), with a /shell settings UI",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "shell",
+    "bash",
+    "git-bash",
+    "msys2",
+    "niubash",
+    "windows"
+  ],
+  "exports": {
+    ".": "./index.ts",
+    "./rpc": "./rpc.ts",
+    "./tui": "./tui.ts"
+  },
+  "files": [
+    "index.ts",
+    "rpc.ts",
+    "tui.ts",
+    "LICENSE"
+  ]
+}
